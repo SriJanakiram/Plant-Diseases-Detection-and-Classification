@@ -20,6 +20,18 @@ This project is a deep learning-based Plant Disease Detection and Classification
 - Classifies plant diseases using ResNet50.
 - High accuracy deep learning model.
 - Easy to run in Google Colab.
+## Results
 
+### Training Accuracy & Loss
+![Training Curves](resnet50_training_curves.png)
+
+### Confusion Matrix
+![Confusion Matrix](confusion_matrix.png)
+
+### Prediction Example
+![Prediction](prediction_result.png)
+
+### Per-Class Accuracy
+![Per Class Accuracy](per_class_accuracy.png)
 ## Author
 Sri Janakiram
